@@ -38,7 +38,7 @@
 ### 코드
 선형검색 알고리즘을 Python과 C++로 구현하면 아래와 같다.
 
-```
+```python
 #Python code
 
 from typing import Sequence
@@ -62,7 +62,7 @@ if __name__ == '__main__':
         print("Key를 찾을 수 없습니다.")
 ```
 
-```
+```c++
 //C++ code
 
 #include <iostream>
