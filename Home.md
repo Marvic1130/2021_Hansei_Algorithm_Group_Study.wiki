@@ -1,7 +1,7 @@
 # 한세대학교 알고리즘 그룹 스터디 2기
 2021년 3월 16일 ~ 진행 중
 
-# [알고리즘 요약](https://github.com/Marvic1130/2021_Hansei_Algorithm_Group_Study/wiki/알고리즘)
+## [알고리즘 요약](https://github.com/Marvic1130/2021_Hansei_Algorithm_Group_Study/wiki/알고리즘)
 
 ***
 
