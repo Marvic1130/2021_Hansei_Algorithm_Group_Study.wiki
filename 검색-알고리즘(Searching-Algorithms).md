@@ -60,6 +60,28 @@ if __name__ == '__main__':
     elif result is False:
         print("Key를 찾을 수 없습니다.")
 ```
+
+```
+//C++ code
+
+#include <iostream>
+using namespace std;
+
+int LinearSearch(int* arr, int index, int key){
+    for(int i = 0; i < index; i++){
+        if(arr[i] == key) return i;
+    }
+    return -1;
+}
+
+int main(int argc, const char * argv[]) {
+    int arr[9] = {2, 4, 5, 7, 1, 9, 3, 8, 6};
+    int result = LinearSearch(arr, 9, 9);
+    if(result == -1) cout << "Key를 찾을 수 없습니다." << endl;
+    else cout << "9는 " << result << "번 index에 있습니다." << endl;
+    return 0;
+}
+```
 ***
 
 
