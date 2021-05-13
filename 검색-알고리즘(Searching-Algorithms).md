@@ -25,7 +25,42 @@
 일반적으로 가장 떠올리기 쉬운 알고리즘이며 구현하기도 제일 쉬운 알고리즘이다.
 예를들어 배열의 원소가 2, 4, 5, 7, 1, 9, 3, 8, 6 이고, 9를 찾으려고 할 때 선형 검색은 아래와 같이 동작한다.
 
+1. 0번 인덱스와 찾고자하는 키값과 비교한다.
+2. 이때 키 값은 9이고 0번 인덱스는 2이므로 다음 인덱스로 넘어간다.
+3. 다음 1번 인덱스는 4 이므로 다음 인덱스로 넘어간다.
+4. 위의 과정을 반복한다.
+5. 5번 인덱스와 키가 일치하므로 인덱스 번호인 5를 반환한다.
 
+이렇게 선형검색은 앞에서부터 차례대로 검색하기 때문에 순차검색(Sequential Search)이라고 부르기도한다.
+
+앞에서부터 차례대로 검색하기 때문에 시간복잡도는 O(n) 이다.
+
+### 코드
+
+```
+#Python code
+
+from typing import Sequence
+
+def LinearSearch(arr: Sequence, key: int):
+    for i in range(len(arr)):
+        if arr[i] == key:
+            return i
+
+    return False
+
+
+if __name__ == '__main__':
+    arr = [2, 4, 5, 7, 1, 9, 3, 8, 6]
+
+    result = LinearSearch(arr, 9)
+    if result is not False:
+        print("9는", result, "번 index에 있습니다.")
+
+    elif result is False:
+        print("Key를 찾을 수 없습니다.")
+```
+***
 
 
 
